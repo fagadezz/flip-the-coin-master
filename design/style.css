@@ -1,0 +1,65 @@
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+    }
+
+    .jeux {
+      font-size: 14px;
+      text-align: center;
+      margin-top: 16px;
+     background-color:  rgb(55, 65, 81);
+     height: 100vh;
+     color: white;
+  padding-top: 100px;
+    }
+    
+h1 {
+  font-size: 70px;
+  color: white;                 /* couleur du texte */
+  -webkit-text-stroke: 2px rgb(34, 31, 31); /* contour noir autour des lettres */
+  font-weight: bold;
+  padding-bottom: 40px;
+}
+.coin {
+  position: relative;   /* conteneur parent */
+    /* hauteur commune */
+    
+  display: flex;  
+  justify-content: center;
+  align-items: center; 
+  margin-top: 130px;
+}
+
+.red {
+  position: absolute;   /* toutes les images se superposent */
+    
+}
+.bat{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  text-align: center;
+ padding: 20px;
+}
+button{
+  padding: 9px;
+  width: 120px;
+  background-color: rgb(49, 49, 141);
+  border-radius: 10px;
+  border: none;
+  color: white;
+  margin: 10px;
+  cursor: pointer;
+  
+}
+p{
+  font-size: 30px;
+  font-weight: 30px;
+}
